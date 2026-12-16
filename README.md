@@ -7,7 +7,8 @@
 <p align="center">
   <a href="https://yyz0703.github.io/PE-AFR/">Interactive Demo</a> |
   <a href="#network-architecture">Network Architecture</a> |
-  <a href="#fusion-results">Fusion Results</a>
+  <a href="#fusion-results">Fusion Results</a> |
+  <a href="#evaluation-logs">Evaluation Logs</a>
 </p>
 
 <p align="center">
@@ -19,21 +20,22 @@
 ---
 
 ## Introduction
-PE-AFR** is a multi-focus image fusion framework that combines a learned residual velocity with explicit Push and Pull guidance during flow evolution.
+
+**PE-AFR** is a multi-focus image fusion framework that combines a learned residual velocity with explicit Push and Pull guidance during flow evolution.
 
 - **Residual flow:** learns the evolution from an initial source-image average toward a fused image.
 - **Push and Pull guidance:** modulates the velocity field using source-derived information and a channel-space direction mapping.
 - **GuideNet:** estimates source-image focus preferences to guide fusion.
 
-The manuscript is currently under review. This repository provides the model architecture code, fusion results, and an interactive visual demonstration.
+The manuscript is currently under review. This repository provides the model architecture code, fusion results, per-image evaluation logs, and an interactive visual demonstration.
 
 ## Network Architecture
 
 <p align="center">
   <img src="docs/assets/1.png" alt="Overview of the PE-AFR framework" width="960">
 </p>
-<p align="center"><b>Figure 1.</b> Overview of the PE-AFR framework.</p>
 
+<p align="center"><b>Figure 1.</b> Overview of the PE-AFR framework.</p>
 
 ## Interactive Visual Demonstration
 
@@ -59,27 +61,30 @@ PE-AFR/
 ├── results/
 │   ├── Lytro/
 │   ├── MFFW/
-│   ├── MFI-WHU/
 │   └── Grayscale/
+├── evaluation_logs/
+│   ├── README.md
+│   ├── t2_per_image_log.csv
+│   ├── t5_per_image_log.csv
+│   └── t6_per_image_log.csv
 └── docs/
     ├── index.html
     ├── app.js
     ├── style.css
     ├── data.js
     └── assets/
-        ├── figure1.png
+        ├── 1.png
         └── ...
 ```
 
 - [Model architecture](./models/): network implementation.
 - [Fusion results](./results/): outputs organized by dataset.
+- [Evaluation logs](./evaluation_logs/): per-image evaluation results for Tables 2, 5, and 6.
 - [Demo source files](./docs/): HTML interface, scripts, and example images.
-
-
 
 ## Fusion Results
 
-The `results/` directory stores PE-AFR fusion outputs in separate dataset folders:
+The `results/` directory stores PE-AFR fusion outputs in separate dataset folders.
 
 | Folder | Contents |
 | --- | --- |
@@ -87,15 +92,26 @@ The `results/` directory stores PE-AFR fusion outputs in separate dataset folder
 | `results/MFFW/` | Fusion outputs for the MFFW dataset. |
 | `results/Grayscale/` | Fusion outputs for the grayscale dataset. |
 
-Each image represents the fused output of one source-image pair. Match outputs to their source pairs by sample identifier rather than file order. The images under `docs/assets/` are used by the interactive demonstration; the dataset results are stored under `results/`.
+Each image represents the fused output of one source-image pair. Match outputs to their source pairs by sample identifier. The images under `docs/assets/` are used by the interactive demonstration, while the dataset results are stored under `results/`.
 
+## Evaluation Logs
 
+Per-image evaluation results for Tables 2, 5, and 6 are available in the [evaluation_logs](./evaluation_logs/) directory. These logs cover retrained network structure ablations, inference-time guidance interventions, and direct regression and ODE inference comparisons.
+
+| File | Experiment |
+| --- | --- |
+| [t2_per_image_log.csv](./evaluation_logs/t2_per_image_log.csv) | Network structure ablations |
+| [t5_per_image_log.csv](./evaluation_logs/t5_per_image_log.csv) | Inference-time guidance interventions |
+| [t6_per_image_log.csv](./evaluation_logs/t6_per_image_log.csv) | Direct regression and ODE inference comparisons |
+
+Further details on the evaluation settings and shared configurations are provided in the [evaluation log documentation](./evaluation_logs/README.md).
 
 ## Release Plan
 
 - [x] Release the model architecture code.
 - [x] Provide fusion results.
 - [x] Provide the interactive visual demonstration interface.
+- [x] Release per-image evaluation logs for Tables 2, 5, and 6.
 - [ ] Release pretrained weights and inference code upon acceptance.
 - [ ] Release the complete training code, preprocessing scripts, and experimental evaluation code upon acceptance.
 
