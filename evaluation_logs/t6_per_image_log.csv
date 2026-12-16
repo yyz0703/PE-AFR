@@ -1,0 +1,121 @@
+﻿table,dataset,configuration,image_index,inferred_filename_by_order,solver,steps,NFE,Q_Piella(Q_S),Q_C,Q_SCD,source_xlsx,source_sheet,excel_row,record_source
+t6,Lytro,Direct_Regression,1,,N/A,N/A,1,0.913245106252457,0.802258287056741,0.670777047155935,t6/Direct_Regression/Lytro/Lytro.xlsx,Sheet1,2,local
+t6,Lytro,Direct_Regression,2,,N/A,N/A,1,0.923510595396242,0.798757353341053,0.410455236905617,t6/Direct_Regression/Lytro/Lytro.xlsx,Sheet1,3,local
+t6,Lytro,Direct_Regression,3,,N/A,N/A,1,0.907041680474823,0.795438875606392,0.584749333218337,t6/Direct_Regression/Lytro/Lytro.xlsx,Sheet1,4,local
+t6,Lytro,Direct_Regression,4,,N/A,N/A,1,0.918500440036318,0.808449979161894,0.390316010940294,t6/Direct_Regression/Lytro/Lytro.xlsx,Sheet1,5,local
+t6,Lytro,Direct_Regression,5,,N/A,N/A,1,0.89855100078142,0.76531794524343,0.665277935803561,t6/Direct_Regression/Lytro/Lytro.xlsx,Sheet1,6,local
+t6,Lytro,Direct_Regression,6,,N/A,N/A,1,0.908157639107735,0.789665415025945,0.3953822644944,t6/Direct_Regression/Lytro/Lytro.xlsx,Sheet1,7,local
+t6,Lytro,Direct_Regression,7,,N/A,N/A,1,0.89987940404561,0.778868175081746,0.447895436183328,t6/Direct_Regression/Lytro/Lytro.xlsx,Sheet1,8,local
+t6,Lytro,Direct_Regression,8,,N/A,N/A,1,0.911852856256476,0.877303630138959,0.468164546616608,t6/Direct_Regression/Lytro/Lytro.xlsx,Sheet1,9,local
+t6,Lytro,Direct_Regression,9,,N/A,N/A,1,0.892166143878917,0.752590778978248,0.691345975837761,t6/Direct_Regression/Lytro/Lytro.xlsx,Sheet1,10,local
+t6,Lytro,Direct_Regression,10,,N/A,N/A,1,0.891857879169072,0.859576791532233,0.70582779181098,t6/Direct_Regression/Lytro/Lytro.xlsx,Sheet1,11,local
+t6,Lytro,Direct_Regression,11,,N/A,N/A,1,0.897098095393649,0.763451285871254,0.502937397049436,t6/Direct_Regression/Lytro/Lytro.xlsx,Sheet1,12,local
+t6,Lytro,Direct_Regression,12,,N/A,N/A,1,0.897985165293744,0.767935835686572,0.615207533512597,t6/Direct_Regression/Lytro/Lytro.xlsx,Sheet1,13,local
+t6,Lytro,Direct_Regression,13,,N/A,N/A,1,0.881717671977574,0.717127121455664,0.751742962695401,t6/Direct_Regression/Lytro/Lytro.xlsx,Sheet1,14,local
+t6,Lytro,Direct_Regression,14,,N/A,N/A,1,0.90243514328695,0.75015745119785,0.552485007367513,t6/Direct_Regression/Lytro/Lytro.xlsx,Sheet1,15,local
+t6,Lytro,Direct_Regression,15,,N/A,N/A,1,0.925941749425491,0.848349780492946,0.209410513819249,t6/Direct_Regression/Lytro/Lytro.xlsx,Sheet1,16,local
+t6,Lytro,Direct_Regression,16,,N/A,N/A,1,0.929116027520932,0.80911556688936,0.473957745874383,t6/Direct_Regression/Lytro/Lytro.xlsx,Sheet1,17,local
+t6,Lytro,Direct_Regression,17,,N/A,N/A,1,0.900461318824834,0.755963473464802,0.783239149559045,t6/Direct_Regression/Lytro/Lytro.xlsx,Sheet1,18,local
+t6,Lytro,Direct_Regression,18,,N/A,N/A,1,0.932477742456892,0.82389243002504,0.202980451376868,t6/Direct_Regression/Lytro/Lytro.xlsx,Sheet1,19,local
+t6,Lytro,Direct_Regression,19,,N/A,N/A,1,0.91220947962996,0.717751062674102,0.592288522383537,t6/Direct_Regression/Lytro/Lytro.xlsx,Sheet1,20,local
+t6,Lytro,Direct_Regression,20,,N/A,N/A,1,0.901617926483204,0.758495844932469,0.43459419016505,t6/Direct_Regression/Lytro/Lytro.xlsx,Sheet1,21,local
+t6,Lytro,Baseline1step,1,,Euler,1,1,0.948068612550711,0.7899997193454,0.615860092029142,t6/Baseline1step/Lytro/1.xlsx,Sheet1,2,local
+t6,Lytro,Baseline1step,2,,Euler,1,1,0.924706712418556,0.79167411740271,0.419526047596813,t6/Baseline1step/Lytro/1.xlsx,Sheet1,3,local
+t6,Lytro,Baseline1step,3,,Euler,1,1,0.890013573004226,0.793217194702085,0.577249877755338,t6/Baseline1step/Lytro/1.xlsx,Sheet1,4,local
+t6,Lytro,Baseline1step,4,,Euler,1,1,0.931352939627994,0.801239959150545,0.392919608497712,t6/Baseline1step/Lytro/1.xlsx,Sheet1,5,local
+t6,Lytro,Baseline1step,5,,Euler,1,1,0.883899858614223,0.751965004434099,0.664696133827413,t6/Baseline1step/Lytro/1.xlsx,Sheet1,6,local
+t6,Lytro,Baseline1step,6,,Euler,1,1,0.902581056126693,0.783523474207551,0.412462228058611,t6/Baseline1step/Lytro/1.xlsx,Sheet1,7,local
+t6,Lytro,Baseline1step,7,,Euler,1,1,0.915873181844599,0.777666405786566,0.455668808328225,t6/Baseline1step/Lytro/1.xlsx,Sheet1,8,local
+t6,Lytro,Baseline1step,8,,Euler,1,1,0.940761528823825,0.871158319051621,0.416196665218778,t6/Baseline1step/Lytro/1.xlsx,Sheet1,9,local
+t6,Lytro,Baseline1step,9,,Euler,1,1,0.85873119489134,0.741527739103284,0.687729466291167,t6/Baseline1step/Lytro/1.xlsx,Sheet1,10,local
+t6,Lytro,Baseline1step,10,,Euler,1,1,0.919397181676349,0.849516549697669,0.652507430132816,t6/Baseline1step/Lytro/1.xlsx,Sheet1,11,local
+t6,Lytro,Baseline1step,11,,Euler,1,1,0.804335807185624,0.754260385122471,0.503343844689163,t6/Baseline1step/Lytro/1.xlsx,Sheet1,12,local
+t6,Lytro,Baseline1step,12,,Euler,1,1,0.866721860848571,0.749546097433036,0.617162862476831,t6/Baseline1step/Lytro/1.xlsx,Sheet1,13,local
+t6,Lytro,Baseline1step,13,,Euler,1,1,0.586607191119509,0.714862259261974,0.75040997733945,t6/Baseline1step/Lytro/1.xlsx,Sheet1,14,local
+t6,Lytro,Baseline1step,14,,Euler,1,1,0.888230236009761,0.734982598420757,0.552414173819933,t6/Baseline1step/Lytro/1.xlsx,Sheet1,15,local
+t6,Lytro,Baseline1step,15,,Euler,1,1,0.966322453163206,0.84427839631944,0.179618607057584,t6/Baseline1step/Lytro/1.xlsx,Sheet1,16,local
+t6,Lytro,Baseline1step,16,,Euler,1,1,0.942659405623291,0.803951929525628,0.456538579699643,t6/Baseline1step/Lytro/1.xlsx,Sheet1,17,local
+t6,Lytro,Baseline1step,17,,Euler,1,1,0.754233474683522,0.755132078514265,0.736865296726258,t6/Baseline1step/Lytro/1.xlsx,Sheet1,18,local
+t6,Lytro,Baseline1step,18,,Euler,1,1,0.977282276263655,0.808551094225151,0.186336906714515,t6/Baseline1step/Lytro/1.xlsx,Sheet1,19,local
+t6,Lytro,Baseline1step,19,,Euler,1,1,0.901539189963067,0.709883408346722,0.584826556740089,t6/Baseline1step/Lytro/1.xlsx,Sheet1,20,local
+t6,Lytro,Baseline1step,20,,Euler,1,1,0.917995033946578,0.745169333841526,0.449073922635219,t6/Baseline1step/Lytro/1.xlsx,Sheet1,21,local
+t6,Lytro,Baseline,1,,Euler,20,20,0.909529471348374,0.802753756875292,0.53303868721308,t6/Baseline/Lytro/Lytro.xlsx,Sheet1,2,local
+t6,Lytro,Baseline,2,,Euler,20,20,0.912957589630919,0.80529810999145,0.394570915366964,t6/Baseline/Lytro/Lytro.xlsx,Sheet1,3,local
+t6,Lytro,Baseline,3,,Euler,20,20,0.898263715442899,0.804660282957327,0.605433344186335,t6/Baseline/Lytro/Lytro.xlsx,Sheet1,4,local
+t6,Lytro,Baseline,4,,Euler,20,20,0.911805958548252,0.818992965409486,0.391540776306284,t6/Baseline/Lytro/Lytro.xlsx,Sheet1,5,local
+t6,Lytro,Baseline,5,,Euler,20,20,0.895920713714669,0.775259478058174,0.63036361052772,t6/Baseline/Lytro/Lytro.xlsx,Sheet1,6,local
+t6,Lytro,Baseline,6,,Euler,20,20,0.896902098814726,0.799204157279549,0.455644083348897,t6/Baseline/Lytro/Lytro.xlsx,Sheet1,7,local
+t6,Lytro,Baseline,7,,Euler,20,20,0.893603994662231,0.793327008749293,0.44883085243504,t6/Baseline/Lytro/Lytro.xlsx,Sheet1,8,local
+t6,Lytro,Baseline,8,,Euler,20,20,0.908844336151748,0.889272051449838,0.40605590510135,t6/Baseline/Lytro/Lytro.xlsx,Sheet1,9,local
+t6,Lytro,Baseline,9,,Euler,20,20,0.870410153115649,0.749131082748955,0.73897306276806,t6/Baseline/Lytro/Lytro.xlsx,Sheet1,10,local
+t6,Lytro,Baseline,10,,Euler,20,20,0.878542650348519,0.864308298952086,0.627371515525041,t6/Baseline/Lytro/Lytro.xlsx,Sheet1,11,local
+t6,Lytro,Baseline,11,,Euler,20,20,0.888197869272678,0.771840511187454,0.511826215498389,t6/Baseline/Lytro/Lytro.xlsx,Sheet1,12,local
+t6,Lytro,Baseline,12,,Euler,20,20,0.893881988845172,0.768072585679162,0.608836817993189,t6/Baseline/Lytro/Lytro.xlsx,Sheet1,13,local
+t6,Lytro,Baseline,13,,Euler,20,20,0.860758922942421,0.727421413436537,0.817133158748619,t6/Baseline/Lytro/Lytro.xlsx,Sheet1,14,local
+t6,Lytro,Baseline,14,,Euler,20,20,0.885781336534579,0.746599195059709,0.556092226069851,t6/Baseline/Lytro/Lytro.xlsx,Sheet1,15,local
+t6,Lytro,Baseline,15,,Euler,20,20,0.928985543112548,0.861752208078379,0.211683062120394,t6/Baseline/Lytro/Lytro.xlsx,Sheet1,16,local
+t6,Lytro,Baseline,16,,Euler,20,20,0.927290751851151,0.824011925655824,0.431369498326682,t6/Baseline/Lytro/Lytro.xlsx,Sheet1,17,local
+t6,Lytro,Baseline,17,,Euler,20,20,0.886376383130767,0.776465253445723,0.736347472378761,t6/Baseline/Lytro/Lytro.xlsx,Sheet1,18,local
+t6,Lytro,Baseline,18,,Euler,20,20,0.928765137466604,0.833274611995997,0.204136298779416,t6/Baseline/Lytro/Lytro.xlsx,Sheet1,19,local
+t6,Lytro,Baseline,19,,Euler,20,20,0.903597353538932,0.724915676781911,0.600977721786755,t6/Baseline/Lytro/Lytro.xlsx,Sheet1,20,local
+t6,Lytro,Baseline,20,,Euler,20,20,0.905646128110462,0.764500482951154,0.443798848502873,t6/Baseline/Lytro/Lytro.xlsx,Sheet1,21,local
+t6,Lytro,One-step PE-AFR,1,,Euler,1,1,0.935558811,0.807428748987685,0.679003125033587,t6/One-step PE-AFR/Lytro/2.xlsx,Sheet1,2,local
+t6,Lytro,One-step PE-AFR,2,,Euler,1,1,0.940973123,0.810341086295167,0.415642370638506,t6/One-step PE-AFR/Lytro/2.xlsx,Sheet1,3,local
+t6,Lytro,One-step PE-AFR,3,,Euler,1,1,0.927089341,0.803969531416619,0.588930804882428,t6/One-step PE-AFR/Lytro/2.xlsx,Sheet1,4,local
+t6,Lytro,One-step PE-AFR,4,,Euler,1,1,0.939157978,0.820723391277903,0.39904813543434,t6/One-step PE-AFR/Lytro/2.xlsx,Sheet1,5,local
+t6,Lytro,One-step PE-AFR,5,,Euler,1,1,0.917744121,0.773944919517062,0.675616117931588,t6/One-step PE-AFR/Lytro/2.xlsx,Sheet1,6,local
+t6,Lytro,One-step PE-AFR,6,,Euler,1,1,0.927264761,0.801634989549381,0.400979983457198,t6/One-step PE-AFR/Lytro/2.xlsx,Sheet1,7,local
+t6,Lytro,One-step PE-AFR,7,,Euler,1,1,0.921302936,0.795211888049987,0.45940451873755,t6/One-step PE-AFR/Lytro/2.xlsx,Sheet1,8,local
+t6,Lytro,One-step PE-AFR,8,,Euler,1,1,0.930692972,0.885164189915448,0.47652599952659,t6/One-step PE-AFR/Lytro/2.xlsx,Sheet1,9,local
+t6,Lytro,One-step PE-AFR,9,,Euler,1,1,0.910810194,0.762302347108058,0.70359512523716,t6/One-step PE-AFR/Lytro/2.xlsx,Sheet1,10,local
+t6,Lytro,One-step PE-AFR,10,,Euler,1,1,0.911047376,0.867258714187738,0.717237470918687,t6/One-step PE-AFR/Lytro/2.xlsx,Sheet1,11,local
+t6,Lytro,One-step PE-AFR,11,,Euler,1,1,0.917569479,0.773342645879411,0.515987237480496,t6/One-step PE-AFR/Lytro/2.xlsx,Sheet1,12,local
+t6,Lytro,One-step PE-AFR,12,,Euler,1,1,0.920449111,0.782923290386281,0.630309969599009,t6/One-step PE-AFR/Lytro/2.xlsx,Sheet1,13,local
+t6,Lytro,One-step PE-AFR,13,,Euler,1,1,0.903313551,0.72518444183823,0.76210191217699,t6/One-step PE-AFR/Lytro/2.xlsx,Sheet1,14,local
+t6,Lytro,One-step PE-AFR,14,,Euler,1,1,0.924195058,0.759445727402284,0.565398113881257,t6/One-step PE-AFR/Lytro/2.xlsx,Sheet1,15,local
+t6,Lytro,One-step PE-AFR,15,,Euler,1,1,0.946253332,0.858934412297816,0.219666187257625,t6/One-step PE-AFR/Lytro/2.xlsx,Sheet1,16,local
+t6,Lytro,One-step PE-AFR,16,,Euler,1,1,0.949240456,0.817601490262885,0.491526111436868,t6/One-step PE-AFR/Lytro/2.xlsx,Sheet1,17,local
+t6,Lytro,One-step PE-AFR,17,,Euler,1,1,0.920462454,0.761809900752913,0.791875248007646,t6/One-step PE-AFR/Lytro/2.xlsx,Sheet1,18,local
+t6,Lytro,One-step PE-AFR,18,,Euler,1,1,0.951077519,0.834586479368465,0.210416605345487,t6/One-step PE-AFR/Lytro/2.xlsx,Sheet1,19,local
+t6,Lytro,One-step PE-AFR,19,,Euler,1,1,0.931348085,0.725861221141181,0.603971703556464,t6/One-step PE-AFR/Lytro/2.xlsx,Sheet1,20,local
+t6,Lytro,One-step PE-AFR,20,,Euler,1,1,0.920273966,0.768851652730986,0.439055827295424,t6/One-step PE-AFR/Lytro/2.xlsx,Sheet1,21,local
+t6,Lytro,Full,1,,Euler,20,20,0.9571219414992435,0.823850486019418,0.758669937445861,t2/Full/Lytro/Lytro.xlsx,Sheet1,2,shared_t2_full
+t6,Lytro,Full,2,,Euler,20,20,0.9615092194556343,0.8338956452104082,0.4718936855324458,t2/Full/Lytro/Lytro.xlsx,Sheet1,3,shared_t2_full
+t6,Lytro,Full,3,,Euler,20,20,0.9443702237078557,0.8276758751928234,0.5871176100510855,t2/Full/Lytro/Lytro.xlsx,Sheet1,4,shared_t2_full
+t6,Lytro,Full,4,,Euler,20,20,0.9591715901199015,0.8490193148354697,0.44435850037526503,t2/Full/Lytro/Lytro.xlsx,Sheet1,5,shared_t2_full
+t6,Lytro,Full,5,,Euler,20,20,0.9304646395914813,0.7866441271194827,0.7725365690602491,t2/Full/Lytro/Lytro.xlsx,Sheet1,6,shared_t2_full
+t6,Lytro,Full,6,,Euler,20,20,0.9447182200265141,0.8272124171091407,0.43312949283622426,t2/Full/Lytro/Lytro.xlsx,Sheet1,7,shared_t2_full
+t6,Lytro,Full,7,,Euler,20,20,0.9402413793036458,0.8096388884568512,0.5150087718883345,t2/Full/Lytro/Lytro.xlsx,Sheet1,8,shared_t2_full
+t6,Lytro,Full,8,,Euler,20,20,0.9588452811879238,0.908145769575792,0.45277474744346713,t2/Full/Lytro/Lytro.xlsx,Sheet1,9,shared_t2_full
+t6,Lytro,Full,9,,Euler,20,20,0.9337272887885927,0.785353013391199,0.7260960462056097,t2/Full/Lytro/Lytro.xlsx,Sheet1,10,shared_t2_full
+t6,Lytro,Full,10,,Euler,20,20,0.9373682262219825,0.8984682874044011,0.7098675014634804,t2/Full/Lytro/Lytro.xlsx,Sheet1,11,shared_t2_full
+t6,Lytro,Full,11,,Euler,20,20,0.9403294215758364,0.7918923554488945,0.6378666219459994,t2/Full/Lytro/Lytro.xlsx,Sheet1,12,shared_t2_full
+t6,Lytro,Full,12,,Euler,20,20,0.9419745117197714,0.7995601987215547,0.6640068658494807,t2/Full/Lytro/Lytro.xlsx,Sheet1,13,shared_t2_full
+t6,Lytro,Full,13,,Euler,20,20,0.9291954089393745,0.7494743591587115,0.7990112212266403,t2/Full/Lytro/Lytro.xlsx,Sheet1,14,shared_t2_full
+t6,Lytro,Full,14,,Euler,20,20,0.9475574416880926,0.7781743092696625,0.6065693307050156,t2/Full/Lytro/Lytro.xlsx,Sheet1,15,shared_t2_full
+t6,Lytro,Full,15,,Euler,20,20,0.9723255430797296,0.8869623771846807,0.26242901710454747,t2/Full/Lytro/Lytro.xlsx,Sheet1,16,shared_t2_full
+t6,Lytro,Full,16,,Euler,20,20,0.970031123319838,0.8654475213161058,0.45151390641823963,t2/Full/Lytro/Lytro.xlsx,Sheet1,17,shared_t2_full
+t6,Lytro,Full,17,,Euler,20,20,0.9417138196208978,0.7867156066218656,0.9002307697823787,t2/Full/Lytro/Lytro.xlsx,Sheet1,18,shared_t2_full
+t6,Lytro,Full,18,,Euler,20,20,0.967279277503536,0.8695529909984225,0.19637730831002603,t2/Full/Lytro/Lytro.xlsx,Sheet1,19,shared_t2_full
+t6,Lytro,Full,19,,Euler,20,20,0.9512124202160048,0.7430019692517382,0.6129838368979662,t2/Full/Lytro/Lytro.xlsx,Sheet1,20,shared_t2_full
+t6,Lytro,Full,20,,Euler,20,20,0.9326833463724669,0.7851299646804784,0.50879634539435,t2/Full/Lytro/Lytro.xlsx,Sheet1,21,shared_t2_full
+t6,Lytro,Heun_10,1,,Heun,10,20,0.92338255,0.8116319807033572,0.6348853128442953,t6/Heun_10/Lytro/Lytro.xlsx,Sheet1,2,local
+t6,Lytro,Heun_10,2,,Heun,10,20,0.93068209,0.8069915397797607,0.4156252391014268,t6/Heun_10/Lytro/Lytro.xlsx,Sheet1,3,local
+t6,Lytro,Heun_10,3,,Heun,10,20,0.91021906,0.8125133095168616,0.6061543086002413,t6/Heun_10/Lytro/Lytro.xlsx,Sheet1,4,local
+t6,Lytro,Heun_10,4,,Heun,10,20,0.92598067,0.816630974618445,0.427421730394865,t6/Heun_10/Lytro/Lytro.xlsx,Sheet1,5,local
+t6,Lytro,Heun_10,5,,Heun,10,20,0.911676,0.7837480237024911,0.6838155235040095,t6/Heun_10/Lytro/Lytro.xlsx,Sheet1,6,local
+t6,Lytro,Heun_10,6,,Heun,10,20,0.90750888,0.8044963616187826,0.4375829058857349,t6/Heun_10/Lytro/Lytro.xlsx,Sheet1,7,local
+t6,Lytro,Heun_10,7,,Heun,10,20,0.90878926,0.8025264007899443,0.47021918358141046,t6/Heun_10/Lytro/Lytro.xlsx,Sheet1,8,local
+t6,Lytro,Heun_10,8,,Heun,10,20,0.92369879,0.8971465693891707,0.45676706813395546,t6/Heun_10/Lytro/Lytro.xlsx,Sheet1,9,local
+t6,Lytro,Heun_10,9,,Heun,10,20,0.89505745,0.7694289356516537,0.7207217985204739,t6/Heun_10/Lytro/Lytro.xlsx,Sheet1,10,local
+t6,Lytro,Heun_10,10,,Heun,10,20,0.89946054,0.8794973268201692,0.7061318350840151,t6/Heun_10/Lytro/Lytro.xlsx,Sheet1,11,local
+t6,Lytro,Heun_10,11,,Heun,10,20,0.91028866,0.7837402895226318,0.5466237798348308,t6/Heun_10/Lytro/Lytro.xlsx,Sheet1,12,local
+t6,Lytro,Heun_10,12,,Heun,10,20,0.90806989,0.7819472382391283,0.6368608137700632,t6/Heun_10/Lytro/Lytro.xlsx,Sheet1,13,local
+t6,Lytro,Heun_10,13,,Heun,10,20,0.88409919,0.7418550077376571,0.7922470616592229,t6/Heun_10/Lytro/Lytro.xlsx,Sheet1,14,local
+t6,Lytro,Heun_10,14,,Heun,10,20,0.90580191,0.7616401626210243,0.5867627330368854,t6/Heun_10/Lytro/Lytro.xlsx,Sheet1,15,local
+t6,Lytro,Heun_10,15,,Heun,10,20,0.93910934,0.8581213778482196,0.18036671014208677,t6/Heun_10/Lytro/Lytro.xlsx,Sheet1,16,local
+t6,Lytro,Heun_10,16,,Heun,10,20,0.94058157,0.823440382179523,0.47834517189242465,t6/Heun_10/Lytro/Lytro.xlsx,Sheet1,17,local
+t6,Lytro,Heun_10,17,,Heun,10,20,0.90992815,0.7812238740885017,0.8001669507650373,t6/Heun_10/Lytro/Lytro.xlsx,Sheet1,18,local
+t6,Lytro,Heun_10,18,,Heun,10,20,0.94061352,0.8197910165003243,0.2156135839700778,t6/Heun_10/Lytro/Lytro.xlsx,Sheet1,19,local
+t6,Lytro,Heun_10,19,,Heun,10,20,0.92035282,0.7328639196489821,0.6172770714413204,t6/Heun_10/Lytro/Lytro.xlsx,Sheet1,20,local
+t6,Lytro,Heun_10,20,,Heun,10,20,0.91094858,0.7695464638730527,0.4791753512408956,t6/Heun_10/Lytro/Lytro.xlsx,Sheet1,21,local
