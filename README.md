@@ -85,7 +85,6 @@ The `results/` directory stores PE-AFR fusion outputs in separate dataset folder
 | --- | --- |
 | `results/Lytro/` | Fusion outputs for the Lytro dataset. |
 | `results/MFFW/` | Fusion outputs for the MFFW dataset. |
-| `results/MFI-WHU/` | Fusion outputs for the MFI-WHU dataset. |
 | `results/Grayscale/` | Fusion outputs for the grayscale dataset. |
 
 Each image represents the fused output of one source-image pair. Match outputs to their source pairs by sample identifier rather than file order. The images under `docs/assets/` are used by the interactive demonstration; the dataset results are stored under `results/`.
